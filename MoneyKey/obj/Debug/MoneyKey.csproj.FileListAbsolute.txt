@@ -1,0 +1,12 @@
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\bin\Debug\MoneyKey.exe.config
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\bin\Debug\MoneyKey.exe
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\bin\Debug\MoneyKey.pdb
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.csproj.AssemblyReference.cache
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.Properties.Resources.resources
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.csproj.GenerateResource.cache
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.csproj.CoreCompileInputs.cache
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.exe
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.pdb
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.exe.config
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.frmLogin.resources
+C:\Users\dalej\Documents\ProyectosC#\MoneyKey-Proyecto\MoneyKey\obj\Debug\MoneyKey.frmDashboard.resources
